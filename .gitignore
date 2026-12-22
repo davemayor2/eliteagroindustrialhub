@@ -4,6 +4,9 @@ reference.png
 AGRO SIGNAGE.png
 Elite Palm Field.jpeg
 
+# Build output (generated on Vercel)
+public/
+
 # OS & editor files
 .DS_Store
 Thumbs.db
