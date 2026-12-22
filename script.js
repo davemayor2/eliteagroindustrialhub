@@ -95,10 +95,7 @@
 
   // 7. Official Estate Flyer Lightbox Modal
   const flyerModal = document.getElementById('flyerModal');
-  const openTriggers = [
-    document.getElementById('openFlyerBtn'),
-    document.getElementById('flyerThumbBtn')
-  ].filter(Boolean);
+  const openTriggers = document.querySelectorAll('[data-open-flyer]');
   const closeModalBtn = document.getElementById('closeFlyerModal');
 
   const setModalOpen = (open) => {
@@ -117,6 +114,18 @@
   }
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') setModalOpen(false);
+  });
+
+  // 7b. Ensure only one property detail video plays at a time
+  const propertyVideos = document.querySelectorAll('.property-video');
+  propertyVideos.forEach((vid) => {
+    vid.addEventListener('play', () => {
+      propertyVideos.forEach((other) => {
+        if (other !== vid && !other.paused) {
+          other.pause();
+        }
+      });
+    });
   });
 
   // 8. Enquiry Form Validation & Instant MVP Confirmation

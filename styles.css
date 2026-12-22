@@ -689,6 +689,162 @@ p {
   font-weight: 700;
 }
 
+/* ================= PROPERTY DETAILS VIDEOS & MEDIA KIT ================= */
+.property-media-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.video-card {
+  background: var(--surface-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 12px 32px rgba(13, 43, 24, 0.05);
+}
+
+.video-frame {
+  position: relative;
+  background: var(--green-950);
+  aspect-ratio: 9 / 14;
+  max-height: 520px;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.property-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  background: var(--green-950);
+}
+
+.video-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+  background: rgba(8, 30, 16, 0.82);
+  color: var(--surface-white);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+}
+
+.video-card-body {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  flex: 1;
+}
+
+.video-card-body h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.video-card-body p {
+  font-size: 0.9rem;
+  color: var(--text-body);
+  line-height: 1.55;
+}
+
+.btn-download {
+  width: 100%;
+}
+
+.media-kit-card {
+  background: var(--green-900);
+  color: var(--surface-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 18px 42px rgba(13, 43, 24, 0.14);
+}
+
+.media-kit-flyer-btn {
+  position: relative;
+  border: 0;
+  padding: 0;
+  background: var(--green-950);
+  cursor: pointer;
+  overflow: hidden;
+  aspect-ratio: 4 / 4.2;
+  width: 100%;
+}
+
+.media-kit-flyer-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.5s ease;
+}
+
+.media-kit-flyer-btn:hover img {
+  transform: scale(1.03);
+}
+
+.media-kit-body {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.media-kit-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--amber-400);
+}
+
+.media-kit-body h3 {
+  color: var(--surface-white);
+  font-size: 1.25rem;
+}
+
+.media-kit-facts {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.86rem;
+  color: var(--text-light-muted);
+}
+
+.media-kit-facts strong {
+  color: var(--surface-white);
+}
+
+.media-kit-actions {
+  margin-top: auto;
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
 /* ================= HOW IT WORKS (4 INTERACTIVE STEPS) ================= */
 .steps-showcase {
   display: grid;
@@ -1002,8 +1158,15 @@ p {
 
 .flyer-card {
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
+  gap: 16px;
+}
+
+.flyer-download-btn {
+  width: 100%;
+  max-width: 390px;
 }
 
 .flyer-preview-btn {
@@ -1682,14 +1845,21 @@ p {
   max-height: 92vh;
   width: 100%;
   display: flex;
-  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
 }
 
 .modal-image {
-  max-height: 90vh;
+  max-height: calc(90vh - 64px);
   width: auto;
   border-radius: var(--radius-md);
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.5);
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: center;
 }
 
 .modal-close {
@@ -1748,6 +1918,14 @@ p {
     grid-template-columns: 1fr 1fr;
   }
 
+  .property-media-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .media-kit-card {
+    grid-column: span 2;
+  }
+
   .stagger-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1790,6 +1968,7 @@ p {
 
   .why-grid,
   .bento-grid,
+  .property-media-grid,
   .packages-grid,
   .stagger-grid,
   .proof-stats-row,
@@ -1799,7 +1978,8 @@ p {
   }
 
   .stat-showcase-card,
-  .bento-span-2 {
+  .bento-span-2,
+  .media-kit-card {
     grid-column: span 1;
   }
 

@@ -23,6 +23,7 @@
       <nav class="main-nav" aria-label="Primary Navigation">
         <a href="#about">About</a>
         <a href="#elite-palm-field">Elite Palm Field</a>
+        <a href="#property-videos">Property Videos</a>
         <a href="#how-it-works">How It Works</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
@@ -46,6 +47,7 @@
       <nav class="mobile-nav">
         <a href="#about" class="mobile-link">About Elite Agro</a>
         <a href="#elite-palm-field" class="mobile-link">Elite Palm Field</a>
+        <a href="#property-videos" class="mobile-link">Property Videos &amp; Flyer</a>
         <a href="#how-it-works" class="mobile-link">How It Works</a>
         <a href="#vision" class="mobile-link">2036 Vision</a>
         <a href="#pricing" class="mobile-link">Pricing &amp; Plans</a>
@@ -170,10 +172,16 @@
           </div>
 
           <div class="section-action-col">
-            <button type="button" class="btn btn-outline" id="openFlyerBtn">
-              <span>View Official Estate Flyer</span>
-              <span class="btn-arrow" aria-hidden="true">↗</span>
-            </button>
+            <div class="inline-btn-group">
+              <button type="button" class="btn btn-outline" id="openFlyerBtn" data-open-flyer>
+                <span>View Official Flyer</span>
+                <span class="btn-arrow" aria-hidden="true">↗</span>
+              </button>
+              <a href="assets/images/elite-palm-field-flyer.jpg" download="Elite-Palm-Field-Official-Flyer.jpg" class="btn btn-accent">
+                <span>Download Flyer</span>
+                <span class="btn-arrow" aria-hidden="true">↓</span>
+              </a>
+            </div>
           </div>
         </div>
 
@@ -281,8 +289,131 @@
       </div>
     </section>
 
+    <!-- ================= PROPERTY DETAILS VIDEOS & DOWNLOADABLE MEDIA ================= -->
+    <section class="section section-cream" id="property-videos">
+      <div class="container">
+        <div class="section-header-split align-end">
+          <div class="section-heading-col">
+            <div class="eyebrow">
+              <span class="eyebrow-diamond"></span>
+              <span class="eyebrow-line"></span>
+              <span>PROPERTY DETAILS • ESTATE VIDEOS &amp; FLYER</span>
+            </div>
+            <h2 class="section-title">
+              Watch Elite Palm Field in action &amp; download the media kit
+            </h2>
+          </div>
+
+          <div class="section-intro-col">
+            <p class="section-lead">
+              Tour the plantation, see key property details directly from the field, and download both estate videos and the official flyer to review or share with family and investment partners.
+            </p>
+          </div>
+        </div>
+
+        <div class="property-media-grid">
+          <!-- Property Video 1 -->
+          <article class="video-card">
+            <div class="video-frame">
+              <span class="video-badge">VIDEO 01 • 1:03</span>
+              <video
+                class="property-video"
+                controls
+                playsinline
+                preload="metadata"
+                poster="assets/images/plantation-road.jpg"
+                aria-label="Elite Palm Field Property Details Video 1"
+              >
+                <source src="assets/images/ELITE%20AGRO%20VIDEO%201.mp4" type="video/mp4" />
+                Your browser does not support HTML5 video playback.
+              </video>
+            </div>
+            <div class="video-card-body">
+              <div>
+                <h3>Property Walkthrough — Part 1</h3>
+                <p>Estate overview, farmland location in Ifite-Ogwari, Anambra State, and oil palm ownership highlights.</p>
+              </div>
+              <a
+                href="assets/images/ELITE%20AGRO%20VIDEO%201.mp4"
+                download="Elite-Palm-Field-Property-Video-1.mp4"
+                class="btn btn-outline btn-download"
+              >
+                <span>Download Video 1</span>
+                <span class="btn-arrow" aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Property Video 2 -->
+          <article class="video-card">
+            <div class="video-frame">
+              <span class="video-badge">VIDEO 02 • 1:04</span>
+              <video
+                class="property-video"
+                controls
+                playsinline
+                preload="metadata"
+                poster="assets/images/harvest-processing.jpg"
+                aria-label="Elite Palm Field Property Details Video 2"
+              >
+                <source src="assets/images/ELITE%20AGRO%20VIDEO%202.mp4" type="video/mp4" />
+                Your browser does not support HTML5 video playback.
+              </video>
+            </div>
+            <div class="video-card-body">
+              <div>
+                <h3>Estate Details &amp; Progress — Part 2</h3>
+                <p>Closer look at estate development, planted F1 Tenera palms, and structured produce-sharing returns.</p>
+              </div>
+              <a
+                href="assets/images/ELITE%20AGRO%20VIDEO%202.mp4"
+                download="Elite-Palm-Field-Property-Video-2.mp4"
+                class="btn btn-outline btn-download"
+              >
+                <span>Download Video 2</span>
+                <span class="btn-arrow" aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Official Flyer & Property Fact Sheet Card -->
+          <article class="media-kit-card">
+            <button type="button" class="media-kit-flyer-btn" data-open-flyer aria-label="Preview full Elite Palm Field Official Flyer">
+              <img src="assets/images/elite-palm-field-flyer.jpg" alt="Elite Palm Field Official Property Flyer" loading="lazy" />
+              <span class="flyer-zoom-tag">Preview Flyer ↗</span>
+            </button>
+
+            <div class="media-kit-body">
+              <span class="media-kit-label">OFFICIAL ESTATE FLYER</span>
+              <h3>Elite Palm Field Summary</h3>
+              <ul class="media-kit-facts">
+                <li><strong>Location:</strong> Ifite-Ogwari, Anambra State</li>
+                <li><strong>Options:</strong> 2 Plots (₦2.5M) • ½ Acre (₦4.5M) • 1 Acre (₦9M Promo)</li>
+                <li><strong>Title:</strong> Registered Survey &amp; Deed of Assignment</li>
+              </ul>
+
+              <div class="media-kit-actions">
+                <a
+                  href="assets/images/elite-palm-field-flyer.jpg"
+                  download="Elite-Palm-Field-Official-Flyer.jpg"
+                  class="btn btn-accent btn-download"
+                >
+                  <span>Download Official Flyer</span>
+                  <span class="btn-arrow" aria-hidden="true">↓</span>
+                </a>
+                <button type="button" class="btn btn-outline-light btn-download" data-open-flyer>
+                  <span>Enlarge Flyer</span>
+                  <span class="btn-arrow" aria-hidden="true">↗</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= HOW THE MODEL WORKS (INTERACTIVE 4 STEPS) ================= -->
-    <section class="section section-cream" id="how-it-works">
+    <section class="section section-white" id="how-it-works">
       <div class="container">
         <div class="section-header-split">
           <div class="section-heading-col">
@@ -534,10 +665,18 @@
         <!-- Featured Estate Flyer + Payment Terms Showcase -->
         <div class="flyer-showcase">
           <div class="flyer-card">
-            <button type="button" class="flyer-preview-btn" id="flyerThumbBtn" aria-label="Click to view full Elite Palm Field flyer">
+            <button type="button" class="flyer-preview-btn" id="flyerThumbBtn" data-open-flyer aria-label="Click to view full Elite Palm Field flyer">
               <img src="assets/images/elite-palm-field-flyer.jpg" alt="Official Elite Palm Field Estate Flyer — Ifite-Ogwari, Anambra State" loading="lazy" />
               <span class="flyer-zoom-tag">Click to enlarge flyer ↗</span>
             </button>
+            <a
+              href="assets/images/elite-palm-field-flyer.jpg"
+              download="Elite-Palm-Field-Official-Flyer.jpg"
+              class="btn btn-accent flyer-download-btn"
+            >
+              <span>Download Official Flyer</span>
+              <span class="btn-arrow" aria-hidden="true">↓</span>
+            </a>
           </div>
 
           <div class="payment-details-card">
@@ -948,6 +1087,7 @@
           <h4>ELITE PALM FIELD</h4>
           <ul>
             <li><a href="#elite-palm-field">Estate Overview</a></li>
+            <li><a href="#property-videos">Property Videos &amp; Flyer</a></li>
             <li><a href="#how-it-works">How It Works</a></li>
             <li><a href="#pricing">Pricing &amp; Payment Plans</a></li>
             <li><a href="#infrastructure">Master Plan &amp; Security</a></li>
@@ -1001,6 +1141,16 @@
     <div class="modal-dialog">
       <button type="button" class="modal-close" id="closeFlyerModal" aria-label="Close Flyer Preview">✕</button>
       <img src="assets/images/elite-palm-field-flyer.jpg" alt="Elite Palm Field Official Estate Flyer" class="modal-image" />
+      <div class="modal-actions">
+        <a
+          href="assets/images/elite-palm-field-flyer.jpg"
+          download="Elite-Palm-Field-Official-Flyer.jpg"
+          class="btn btn-accent"
+        >
+          <span>Download Official Flyer</span>
+          <span class="btn-arrow" aria-hidden="true">↓</span>
+        </a>
+      </div>
     </div>
   </div>
 
