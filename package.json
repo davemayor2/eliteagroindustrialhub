@@ -1,0 +1,12 @@
+{
+  "name": "elite-agro-industrial-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official MVP website for Elite Agro Industrial Hub Ltd & Elite Palm Field",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "preview": "node server.js",
+    "build": "node -e \"console.log('Static site ready — no build step required.')\""
+  }
+}
